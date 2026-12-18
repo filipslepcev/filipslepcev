@@ -1,40 +1,23 @@
-<h1 align="center">Hi, I'm Fil</h1>
-<h3 align="center">I am a developer from Canada, who is currently studying Computer Science at WLU</h3>
+# Filip Slepcev
 
-<h3 align="left">✨ About Me:</h3>
+**Software developer based in Canada** · [LinkedIn](https://www.linkedin.com/in/filip-slepcev/)
 
-- 🔭 I’m currently working on **Recordscratch, Stride**
+I build iOS apps and the APIs behind them. I also spend time making the software I use every day feel more natural, from the way I log a workout to how I switch windows on Linux.
 
-- 🌱 I’m currently learning **SwiftUI, Home Networking**
+## [Stride](https://github.com/filipslepcev/stride)
 
-- 📫 How to reach me **filipslepcev@gmail.com**
+An iOS training log for running, cycling, and swimming. I wanted to see what I planned to do alongside what I actually did. Stride keeps both in one place, with distance, duration, and perceived effort for each workout.
 
+I built the interface in **SwiftUI** and use **Supabase** for authentication and workout storage.
 
-<h3 align="left">🤖 Languages and Tools:</h3>
-<code><img style="width:30px;height:30px;" alt="javascript" src="https://raw.githubusercontent.com/github/explore/80688e429a7d4ef2fca1e82350fe8e3517d3494d/topics/javascript/javascript.png"></code>
-<code><img style="width:30px;height:30px;" alt="typescript" src="https://raw.githubusercontent.com/github/explore/80688e429a7d4ef2fca1e82350fe8e3517d3494d/topics/typescript/typescript.png"></code>
-<code><img style="width:30px;height:30px;" alt="C" src="https://raw.githubusercontent.com/jmnote/z-icons/master/svg/c.svg"></code>
-<code><img style="width:30px;height:30px;" alt="Java" src="https://raw.githubusercontent.com/jmnote/z-icons/master/svg/java.svg"></code>
-<code><img style="width:30px;height:30px;" alt="Python" src="https://raw.githubusercontent.com/jmnote/z-icons/master/svg/python.svg"></code>
-<code><img style="width:30px;height:30px;" alt="react" src="https://raw.githubusercontent.com/github/explore/80688e429a7d4ef2fca1e82350fe8e3517d3494d/topics/react/react.png"></code>
-<code><img style="width:30px;height:30px;" alt="graphql" src="https://raw.githubusercontent.com/github/explore/5c058a388828bb5fde0bcafd4bc867b5bb3f26f3/topics/graphql/graphql.png"></code>
-<code><img style="width:30px;height:30px;" alt="bash" src="https://raw.githubusercontent.com/jmnote/z-icons/master/svg/bash.svg"></code>
+## Selected projects
 
-<h3 align="left">📈 My Stats:</h3>
-<table>
-  <tr>
-    <td>
-        <img alt="Filip's github stats" src="https://github-readme-stats.vercel.app/api?username=Filip-Slepcev">
-    </td>
-    <td>
-        <img alt="Filip's github top languages" src="https://github-readme-stats.vercel.app/api/top-langs/?username=Filip-Slepcev">
-    </td>
-  </tr>
-</table>
+| Project | What I built |
+| :--- | :--- |
+| [Fastify + Clerk](https://github.com/filipslepcev/Fastify-Clerk-Setup) | A TypeScript starter showing how to add Clerk authentication to a Fastify API. |
+| [Canadian rental prices](https://github.com/filipslepcev/CP321_Final) | A Python notebook that maps average rents across Canada by apartment size using GeoPandas and Matplotlib. |
+| [NestJS + GraphQL](https://github.com/filipslepcev/nestjs-graphql) | A GraphQL API for users and gyms with JWT authentication. |
 
+## On my desktop
 
-<h3 align="left">📫 Connect with me:</h3>
-<p align="left">
-<a href="https://linkedin.com/in/filip-slepcev" target="blank"><img align="center" src="https://raw.githubusercontent.com/rahuldkjain/github-profile-readme-generator/master/src/images/icons/Social/linked-in-alt.svg" alt="filip slepcev" height="30" width="40" /></a>
-<a href="https://instagram.com/filipslepcev" target="blank"><img align="center" src="https://raw.githubusercontent.com/rahuldkjain/github-profile-readme-generator/master/src/images/icons/Social/instagram.svg" alt="filipslepcev" height="30" width="40" /></a>
-</p>
+I use Hyprland on Linux and build small tools in Python and GTK. My dock groups windows by application, and a settings panel lets me adjust the desktop without editing configuration files. I’ve also been refining Thunderbird’s message list so the sender, folder, and date are easier to scan.
